@@ -1,0 +1,810 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252"><script>
+<!--
+var images1 = new Array("images/home_pic1.jpg","images/home_pic2.jpg","images/home_pic3.jpg");
+var images2 = new Array("images/home_pic4.jpg","images/home_pic5.jpg","images/home_pic6.jpg","images/home_pic7.jpg");
+var images3 = new Array("images/home_pic8.jpg","images/home_pic9.jpg","images/home_pic10.jpg","images/home_pic11.jpg");
+var images4 = new Array("images/home_pic12.jpg","images/home_pic13.jpg","images/home_pic14.jpg");
+
+var ImageNo1 = Math.floor(Math.random()*images1.length);
+var ImageNo2 = Math.floor(Math.random()*images2.length);
+var ImageNo3 = Math.floor(Math.random()*images3.length);
+var ImageNo4 = Math.floor(Math.random()*images4.length);
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+
+
+var lastDivName ="eleven"
+			function divSwap (idName) {
+				if (document.all) {
+					document.all[lastDivName].style.visibility = "hidden"
+					document.all[idName].style.visibility = "visible"
+				} else {
+					document.layers[lastDivName].visibility = "hide"
+					document.layers[idName].visibility = "show"
+				}
+				lastDivName = idName;
+			}
+			
+//-->
+</script>
+<title>Readings</title>
+
+<link rel="stylesheet" href="styles.css" type="text/css">
+<style>
+<!--
+span.MsoHyperlink
+	{mso-style-parent:"";
+	color:blue;
+	text-decoration:underline;
+	text-underline:single}
+-->
+</style>
+</head>
+
+<body bgcolor="#6D82AD" text="#000000">
+
+<table width="780" border="0" cellpadding="1" cellspacing="0" bgcolor="#000000" align="center">
+  <tbody><tr>
+    <td>
+    <table width="780" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+      <tbody><tr>
+        <td colspan="2" bgcolor="#03266C">
+        <img src="images/banner_top_border.gif" width="790" height="19"></td>
+      </tr>
+      <tr>
+        <td colspan="2" bgcolor="#03266C">
+        <img src="images/course_title.gif" width="504" height="59">
+        <script language="javascript">document.writeln('<IMG SRC="https://matthewfabb.com/richardbday/current/pol309y/',images1[ImageNo1],'" BORDER=0 valign=top><img src="images/divider1.gif"><IMG SRC="https://matthewfabb.com/richardbday/current/pol309y/',images2[ImageNo2],'" BORDER=0 valign=top><img src="images/divider2.gif"><IMG SRC="https://matthewfabb.com/richardbday/current/pol309y/',images3[ImageNo3],'" BORDER=0 valign=top><img src="images/divider3.gif"><IMG SRC="https://matthewfabb.com/richardbday/current/pol309y/',images4[ImageNo4],'" BORDER=0 valign=top><img src="images/divider4.gif" width="10" height="59">');
+		  //--></script>
+
+
+
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" bgcolor="#03266C">
+        <img src="images/banner_bottom_border.gif" width="790" height="21"></td>
+      </tr>
+      <tr>
+        <td align="center" colspan="2">
+        <a href="index.html">
+        <img src="images/home_off.gif" border="0" name="home" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage(&#39;home&#39;,&#39;&#39;,&#39;images/home_on.gif&#39;,1)" width="117" height="18"></a><a href="course_outline.html"><img src="images/course_outline_off.gif" border="0" name="course_outline" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage(&#39;course_outline&#39;,&#39;&#39;,&#39;images/course_outline_on.gif&#39;,1)" width="116" height="18"></a><a href="essays.html"><img src="images/essay_topics_off.gif" border="0" name="essays" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage(&#39;essays&#39;,&#39;&#39;,&#39;images/essay_topics_on.gif&#39;,1)" width="117" height="18"></a><a href="readings.html"><img src="images/readings_off.gif" border="0" name="readings" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage(&#39;readings&#39;,&#39;&#39;,&#39;images/readings_on.gif&#39;,1)" width="116" height="18"></a><a href="articles.html"><img src="images/articles_off.gif" border="0" name="articles" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage(&#39;articles&#39;,&#39;&#39;,&#39;images/articles_on.gif&#39;,1)" width="117" height="18"></a><a href="links.html"><img src="images/links_off.gif" border="0" name="link" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage(&#39;link&#39;,&#39;&#39;,&#39;images/links_on.gif&#39;,1)" width="117" height="18"></a></td>
+      </tr>
+      <tr>
+        <td width="180" align="right" valign="top"><br>
+        <br>
+        <table width="150" border="0" cellspacing="0" cellpadding="1" bgcolor="#D3D3D3" height="314">
+          <tbody><tr>
+            <td>
+            <table width="150" border="0" cellspacing="0" cellpadding="10" bgcolor="#F2F2F2" height="314">
+              <tbody><tr>
+                <td align="center" valign="middle">
+                <i>
+                <img src="images/books2.jpg" width="131" height="204"><br>
+                </i>
+                <br>
+                <img src="images/books1.jpg" width="131" height="204"></td>
+              </tr>
+            </tbody></table>
+            </td>
+          </tr>
+        </tbody></table>
+        <p><br>
+        <br>
+        </p></td>
+        <td width="580" align="center" valign="middle"><br>
+        <br>
+        <table width="550" border="0" cellspacing="0" cellpadding="1" bgcolor="#D3D3D3" height="450">
+          <tbody><tr>
+            <td>
+            <table width="550" height="450" border="0" cellpadding="10" cellspacing="0" bgcolor="#F2F2F2" class="articletext">
+              <tbody><tr>
+                <td valign="top">
+                <div align="center">
+                  <b><span style="background-color: #F2F2F2">[<a href="readings.html#september">September</a>][<a href="readings.html#october">October</a>][<a href="readings.html#november">November</a>][<a href="readings.html#january">January</a>][<a href="readings.html#february">February</a>][<a href="readings.html#march">March</a>]<br>
+                  ____________________________________________________________________
+                  <br>
+                  <br>
+                  </span>
+                  <font face="Verdana">
+                  <span style="background-color: #F2F2F2">
+                  <br>
+                  </span>
+                  <font size="2"><span style="background-color: #F2F2F2">POL
+                  </span> <strong><span style="background-color: #F2F2F2">309Y</span></strong></font></font></b><font face="Verdana"><font size="2"><span style="background-color: #F2F2F2"><br>
+                  <br>
+                  </span>
+                  </font>
+                  <strong><font size="2">
+                  <span style="background-color: #F2F2F2">THE STATE, PLANNING AND MARKETS</span></font></strong></font></div>
+                <p><font size="2" face="Verdana">
+                <span style="background-color: #F2F2F2">______________________________________________________________________________<br>
+                </span>
+                </font>
+                <strong><font size="2"><font face="Verdana">
+                <span style="background-color: #F2F2F2"><br>
+                SECTION I: BASIC CONCEPTS - COMMUNITY, MARKET, INDIVIDUAL</span></font><span style="background-color: #F2F2F2"><br>
+                _____________________________________________________________________</span></font></strong><span style="background-color: #F2F2F2">
+                </span>
+                </p>
+                <p class="MsoNormal" align="left"><font size="2" face="Verdana">
+                <span style="letter-spacing: -.15pt; font-weight: 700; background-color: #F2F2F2">1</span><span style="background-color: #F2F2F2"><span lang="EN-GB" style="letter-spacing: -.15pt; font-weight: 700; ">) 
+                September</span><span style="letter-spacing: -.15pt; font-weight: 700; "> 
+                3 
+                - </span>
+                <span style="letter-spacing: -.15pt; font-weight: 700; " lang="EN-GB">
+                Discussion of Syllabus and Course Requirements</span></span><span style="letter-spacing: -.15pt; font-weight: 700; background-color: #F2F2F2">
+                </span></font></p>
+                <p class="MsoNormal" align="left"><font size="2" face="Verdana">
+                <span style="letter-spacing: -.15pt; font-weight: 700; background-color: #F2F2F2" lang="EN-GB">2) September
+                </span><span style="background-color: #F2F2F2">
+                <span style="letter-spacing: -.15pt; font-weight: 700; ">
+                10 - 
+                Cultural Norms in Indigenous non-market Communities<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>
+                <span style="letter-spacing: -.15pt; ">Raymond Pierotti, <i>
+                Indigenous Knowledge, Ecology and Evolutionary Biology, </i>chs. 
+                1-2</span></span><span style="letter-spacing: -.15pt; background-color: #F2F2F2"><i><br>
+                </i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                [Online UTM]</span></font></p>
+                <p class="MsoNormal" align="left">
+                <font face="Verdana" size="2">
+                <b>
+                <span style="letter-spacing: -0.15pt; background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                2b) September 10 - Plato and Aristotle - Markets on the Horizon <br>
+                </span>
+                </b>
+                <span style="letter-spacing: -0.15pt; ">
+                <span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Karl Polanyi, 'Aristotle Discovers the Economy' (pp. 78-115)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </span>
+                <a target="_blank" href="Polanyi%20on%20Aristotle.pdf">
+                <font color="#0000FF" face="Verdana" size="2">
+                <span style="background-color: #F2F2F2">Polanyi on 
+                Aristotle.pdf</span></font></a></span></font></p>
+                <p class="MsoNormal" align="left">
+                <span style="letter-spacing: -0.15pt; background-color: #F2F2F2">
+                <b><font face="Verdana" size="2">3) September 17 - From 'Just 
+                Price' to Adam Smith's Theory of Morality and Markets<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font></b></span>
+                <span style="background:#F2F2F2 url('https://matthewfabb.com/richardbday/current/pol309y/none'); font-family:Verdana; letter-spacing:-.15pt" lang="EN-GB"><font size="2">L. 
+                Strauss &amp; J. Cropsey (eds.), </font><i><font size="2">History of 
+                Political Philosophy</font></i></span><font face="Verdana" size="2"><span style="letter-spacing: -.15pt; background-color: #F2F2F2" lang="EN-GB">,</span><span style="background-color: #F2F2F2"><span style="letter-spacing: -.15pt; "> </span>
+                <span style="letter-spacing: -.15pt; " lang="EN-GB">
+                pp. 635-58<br>
+                </span>
+                </span>
+                <span style="letter-spacing: -.15pt; ">
+                <span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </span> 
+                <font color="#0000FF"><span style="background-color: #F2F2F2">[</span></font></span></font><span style="font-size: 9pt; font-family: Georgia,serif; background-color:#F2F2F2"><font face="Verdana" size="2"><font size="2"><a target="_blank" href="Cropsey%20on%20Adam%20Smith.pdf"><font color="#0000FF" size="2">Cropsey 
+                on Adam Smith.pdf</font></a>]</font><font color="#0000FF"> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font>
+                </font></span><font size="2" face="Verdana">
+                <span style="background-color: #F2F2F2">E. K. Hunt &amp; Mark Lautzenheiser, <i>History of Economic Thought: 
+                A Critical Perspective<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i>ch. 3 [Online at UTM]</span></font></p>
+                <p class="MsoNormal" align="left">
+                <font face="Verdana" size="2"><b>
+                <span style="background-color: #F2F2F2">4) September 24 - Friedman and 
+                Hayek: Individuals, Markets and the Rule of Law<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span> </b>
+                <span style="background-color: #F2F2F2">Milton 
+                Friedman, <i>Capitalism and Freedom </i>[Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Hayek, <i>The 
+                Fatal Conceit: The Errors of Socialism </i>[Online at UTM]<i><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i><b>OPTIONAL:</b><i><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i>Friedrich Hayek,<i> The 
+                Road to Serfdom</i> [Online at UTM]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Isaiah 
+                Berlin, 'Two Concepts of Liberty' (https://berlin.wolf.ox.ac.uk 
+                &gt; tcl &gt; tcl-a)</span></font></p>
+                <p class="MsoNormal" align="left">
+                <font face="Verdana" size="2">
+                <b><span style="background-color: #F2F2F2">5) October 1 - The Positive Model of Economic 'Science'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span> </b></font>
+                <font size="2">
+                <span style="background-color: #F2F2F2">&nbsp;
+                <strong style="color: rgb(0, 0, 0); font-family: Verdana, Arial, Helvetica, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: -webkit-left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; font-weight:400">
+                F. A. Hayek, &quot;The Use of Knowledge in Society&quot; in </strong>
+                <strong style="color: rgb(0, 0, 0); font-family: Verdana, Arial, Helvetica, sans-serif; font-style: italic; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: -webkit-left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; font-weight:400">
+                Individualism and Economic Order<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>
+                <strong style="color: rgb(0, 0, 0); font-family: Verdana, Arial, Helvetica, sans-serif; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: -webkit-left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; font-weight:400">
+                [Online at UTM]</strong><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><font face="Verdana"><span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp; Milton Friedman. 'The 
+                Methodology of Positive Economics' in Daniel M. Hausman, <i>The<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Philosophy of Economics, </i>ch. 7 [Online at UTM]&nbsp; </span> </font> </font></p>
+                <p class="MsoNormal" align="left">
+                <b><font face="Verdana" size="2">
+                <span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;5b) October 8 - 
+                Polanyi and Hayek on Nature, Culture and Markets</span></font></b><font face="Verdana" size="2"><b><span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
+                </span>
+                </b><span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Karl Polanyi, <i>The Great Transformation</i> (pp. 19-116) 
+                [Online at UTM]<br>
+                </span>
+                <b><span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                OPTIONAL:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </span>
+                </b>
+                </font>
+                <span style="font-size: 9pt; font-family: Georgia,serif; background-color:#F2F2F2"><font face="Verdana" size="2">George Dalton, ed, <i>Tribal 
+                and Peasant Economies</i>, pgs. 438-455<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Internet Archive] 
+                (Two short essays by Max Weber)</font></span><font face="Verdana" size="2"><b><span style="background-color: #F2F2F2">
+                </span> </b><span style="background-color: #F2F2F2"><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </span>
+                </font>
+                <span style="letter-spacing: -0.15pt; background-position: 0% 0%; background-color:#F2F2F2">
+                <i><font face="Verdana" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                G</font></i></span><font face="Verdana"><i><font size="2"><span lang="EN-GB" style="letter-spacing: -.15pt; background-image: url('https://matthewfabb.com/richardbday/current/pol309y/none'); background-repeat: repeat; background-attachment: scroll; background-position: 0% 0%"><span style="background-color: #F2F2F2">regory Baum, Karl Polanyi on Ethics and Economics</span></span></font><span style="background-color: #F2F2F2"><b><span style="letter-spacing: -.15pt; background-image: url('https://matthewfabb.com/richardbday/current/pol309y/none'); background-repeat: repeat; background-attachment: scroll; background-position: 0% 0%"><font size="2">
+                </font>
+                </span>
+                </b>
+                </span>
+                </i>
+                <span style="letter-spacing: -.15pt; background-image: url('https://matthewfabb.com/richardbday/current/pol309y/none'); background-repeat: repeat; background-attachment: scroll; background-position: 0% 0%">
+                <font size="2"><span style="background-color: #F2F2F2">[Online at UTM]</span></font></span></font><b><i><span lang="EN-GB" style="background:#F2F2F2 url('https://matthewfabb.com/richardbday/current/pol309y/none'); letter-spacing: -.15pt; "><font size="2"><br>
+                </font>
+                </span></i>
+                </b>
+                <i>
+                <span style="letter-spacing: -.1pt; font-weight: 700; background-image: url('https://matthewfabb.com/richardbday/current/pol309y/none'); background-repeat: repeat; background-attachment: scroll; ">
+                <font size="2"><span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </span>
+                </font>
+                </span>
+                <span style="background:#F2F2F2 url('https://matthewfabb.com/richardbday/current/pol309y/none'); letter-spacing: -.1pt; font-weight: 700; ">
+                <font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font>
+                </span>
+                <font face="Verdana">
+                <span lang="EN-GB" style="background:#F2F2F2 url('https://matthewfabb.com/richardbday/current/pol309y/none'); letter-spacing: -.1pt; ">
+                <font size="2">Gareth Dale, Karl Polanyi: The Limits of the Market</font></span><span style="letter-spacing: -.1pt; background-image: url('https://matthewfabb.com/richardbday/current/pol309y/none'); background-repeat: repeat; background-attachment: scroll; background-position: 0% 0%"><font size="2"><span style="background-color: #F2F2F2">
+                </span>
+                </font></span></font></i>
+                <font face="Verdana">
+                <span style="background:#F2F2F2 url('https://matthewfabb.com/richardbday/current/pol309y/none'); letter-spacing: -.1pt; ">
+                <font size="2">[Online at UTM]&nbsp; </font></span></font>
+                <span style="background-color: #F2F2F2">__________________________________________________________________________________________<br>
+                </span>
+                <i><strong><span style="background-color: #F2F2F2"><br>
+                </span>
+                </strong></i><font face="Verdana"><strong><font size="2">
+                <span style="background-color: #F2F2F2">SECTION II: MODERN 
+                CAPITALISM - KEYNESIAN 'PLANNING' AND 'CREATIVE DESTRUCTION'</span></font></strong><i><strong><span style="background-color: #F2F2F2"><font size="2" color="#FF0000">
+                </font> <br>
+                </span>
+                </strong></i>
+                </font><span style="background-color: #F2F2F2">____________________________________________________________________________________________</span><strong><i><span style="background-color: #F2F2F2"><br>
+                </span>
+                </i></strong>
+                <b><span style="background-color: #F2F2F2"><br>
+                </span>
+                <font face="Verdana"><span style="background-color: #F2F2F2"><font size="2">6) October 8</font> -
+                </span> </font>
+                </b><font size="2"><font face="Verdana"><strong>
+                <span style="background-color: #F2F2F2">J. M. Keynes: 
+                The Great Depression and the Crisis of Capitalism</span></strong><span style="background-color: #F2F2F2"> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span> </font>
+                <span style="background-color: #F2F2F2">
+                <strong style="font-weight: 400"><font face="Verdana">&nbsp;Robert 
+                Skidelsky, <i>Keynes: A Very Short Introduction.</i> ch. 4<i>
+                </i>[Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </font></strong></span><font face="Verdana">
+                <span style="background-color: #F2F2F2"><strong>OPTIONAL: <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </strong></span><strong style="font-weight: 400">
+                <span style="background-color: #F2F2F2">William J. Barber, <i>
+                A History of Economic Thought, </i>Part IV: 'Keynesian 
+                Economics'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span> </strong></font> </font>
+                <strong style="font-weight: 400; background-color:#F2F2F2"><font size="2" face="Verdana">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                [</font></strong><span style="line-height: 150%; font-family: Verdana; background-color:#F2F2F2"><font size="2">Internet 
+                Archive]<br>
+                <b>7</b></font></span><font face="Verdana" size="2"><b><span style="background-color: #F2F2F2">) October 
+                15 - Capitalism After 1945: Fiscal policy, Monetary Policy, and Digital 
+                Currencies (?)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OPTIONAL:<br>
+                </span>
+                </b><span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Wolfgang Streeck, <i>How Will Capitalism End?, </i>pp. 1-112)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Martin Wolf, 'Crisis of Democratic Capitalism' in <i>Capitalism 
+                and Society, </i>Volume 16,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Issue 1, 2022, Article 6 (https://ssrn.com/abstract=4138759)</span></font></p>
+                <p class="MsoNormal" align="left">
+                <b><font face="Verdana" size="2">
+                <span style="background-color: #F2F2F2">8) October 22 -</span></font><span style="background-color: #F2F2F2">
+                </span> </b>
+                <font size="2" face="Verdana"><strong>
+                <span style="background-color: #F2F2F2">J. K. Galbraith: Modern Capitalism 
+                (Affluence without Purpose)</span></strong><span style="background-color: #F2F2F2">
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong style="font-weight: 400">J. 
+                K. Galbraith, <em>The New Industrial State</em></strong>, Chs. 
+                1-4, 25-9, 35 [Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <b>&nbsp; OPTIONAL:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b>Galbraith, <i>Economics and the Public Purpose, </i>pp. 
+                241-324<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span style="line-height: 150%">
+                Galbraith,</span> <i>The Affluent Society</i> [Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Galbraith, <i>The Culture of Contentment </i>[Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Galbraith, <i>The Good Society </i>[<span style="line-height: 150%">Internet 
+                Archive]</span> </span> </font></p>
+                <p class="MsoNormal" align="left">
+                <b><font face="Verdana" size="2" color="#FF0000">
+                <span style="background-color: #F2F2F2">READING WEEK 
+                OCTOBER 28-NOVEMBER 1</span></font></b></p>
+                <p class="MsoNormal" align="left">
+                <b><font size="2"> <strong><font face="Verdana">
+                <span style="background-color: #F2F2F2">9) November 5 -&nbsp;
+                </span>
+                </font> </strong></font> </b>
+                <font size="2" face="Verdana"><b>
+                <span style="background-color: #F2F2F2">Joseph Schumpeter: Bureaucracy and 'Creative Destruction'<br>
+                </span>
+                </b><span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Schumpeter,<i> Capitalism, Socialism and Democracy, </i>Part II 
+                [Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <b>OPTIONAL:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </b>Thomas McGraw,<i> Prophet of Innovation: Joseph Schumpeter 
+                and Creative<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Destruction </i>[Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Harry F. Dahms, 'From Creative Action to the Rationalization of 
+                the Economy:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Joseph A. Schumpeter's Social Theory' in <i>Sociological Theory</i>, 
+                Vol. 13,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No. 1, 1995, pp. 1-13 [Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Philippe Aghion, Celine Antonin &amp; Simon Bunel, <i>The Power of 
+                Creative Destruction<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i>(Online at UTM)</span></font></p>
+                <p class="MsoNormal" dir="ltr"><font size="2" face="Verdana"><b>
+                <span style="background-color: #F2F2F2">10) November 12 -
+                Ralph Miliband: Capitalism and Social Class<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span> 
+                </b><span style="background-color: #F2F2F2">&nbsp;Ralph 
+                Miliband, <i>The State in Capitalist Society </i>[Internet 
+                Archive]</span></font><span lang="EN-US"><font size="2"><span style="line-height: 150%; font-family: Verdana; background-color: #F2F2F2" lang="EN-GB"><br>
+                </span></font><font face="Verdana" size="2">
+                <span style="line-height: 150%; background-color: #F2F2F2" lang="EN-GB">&nbsp;</span></font></span><font face="Verdana" size="2"><span style="line-height: 150%; background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <b>OPTIONAL:<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </b>
+                </span><span style="background-color: #F2F2F2">Ralph Miliband,<i> Divided 
+                Societies: Class Struggle in Contemporary Capitalism<br>
+                </i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                [Internet Archive]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Paul Wetherly, Clyde W. Barrow &amp; Peter Burnham (eds),</span><i><span style="background-color: #F2F2F2"> Class 
+                Power and the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                State in Capitalist Society</span></i></font></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <font face="Verdana"><b><font size="2">
+                <span style="background-color: #F2F2F2">11) November 19 - </span> </font></b>
+                </font>
+                <font size="2"><b><font face="Verdana">
+                <span style="background-color: #F2F2F2">&nbsp;</span></font></b></font><font face="Verdana"><b><font size="2"><span style="background-color: #F2F2F2">Karl Marx: Cyclical Crises and the 'Science of 
+                Freedom'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span> </font></b>
+                <font size="2"><span style="background-color: #F2F2F2">Robert C. Tucker (ed), <i>The Marx-Engels Reader</i>, 
+                Part II [Internet Archive]</span><span style="line-height: 150%; background-color: #F2F2F2"><br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <b>&nbsp;OPTIONAL:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </b>Ernest Mandel, <i>The Formation of the Economic Thought of 
+                Karl Marx<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i>[Internet Archive]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                William J. Barber,<i> </i>A History of Economic Thought, Part II 
+                [Internet Archive]</span></font></font></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <span style="font-weight: 700; background-color: #F2F2F2">
+                <font face="Verdana" size="2" color="#FF0000">12) November 26 
+                FIRST TERM TEST 35%</font></span><font face="Verdana"><span style="background-color: #F2F2F2"><em style="font-style: normal"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font></em>
+                <font size="2">
+                <span style="line-height: 150%">
+                <b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </b>
+                </span></font></span><span style="line-height: 150%">
+                <font size="2"><span style="background-color: #F2F2F2"><br>
+                </span>
+                </font></span></font><span style="background-color: #F2F2F2">_________________________________________________________________________________________
+                <br>
+                </span>
+                <strong><span style="background-color: #F2F2F2"><br>
+                </span>
+                <font size="2" face="Verdana">
+                <span style="background-color: #F2F2F2">SECTION III: STALINIST PLANNING VS. MARKET 
+                SOCIALISM </span> </font></strong> 
+                <span style="background-color: #F2F2F2"> <br>
+                _________________________________________________________________________________________<br>
+                </span>
+                <font face="Verdana">
+                <font size="2"><b><span style="background-color: #F2F2F2"><br>
+                </span> </b></font>
+                </font>
+                <font size="2"><b><span style="background-color: #F2F2F2"><br>
+                1<font face="Verdana">3)</font></span><font face="Verdana"><span style="background-color: #F2F2F2"> 
+                January 7 -</span></font></b></font><font face="Verdana"><font size="2"><span style="background-color: #F2F2F2"> '<b>War Communism', the 
+                'New Economic Policy' and Collectivization<br>
+                </b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Alec Nove,<i> 
+                An Economic History of the USSR</i>, chs. 1-6 [Internet Archive]<br>
+                </span>
+                </font><span style="background-color: #F2F2F2"><span style="line-height: 150%">
+                <font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </font><b><font size="2">OPTIONAL</font></b></span><font size="2">:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                S. A. Smith, <i>The Russian Revolution: A Very Short 
+                Introduction </i>[Online at UTM]<i><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i>E. H. Carr, <i>The Russian Revolution from Lenin to Stalin</i>,<i> 
+                1917-1929<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i></font><em style="font-style: normal"><font size="2">R. B. Day, 'Preobrazhensky and the Theory of the Transition 
+                Period' in </font></em><font size="2">
+                <em>Soviet<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Studies, </em>XXVIII, <em style="font-style: normal">No. 2 
+                (April, 1975) [Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                R. B. Day, </em><em>Leon Trotsky and the Politics of Economic 
+                Isolation</em></font></span></font></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <font face="Verdana">
+                <font size="2"><b><span style="background-color: #F2F2F2">14) January 
+                14 - </span> </b></font>
+                <span style="background-color: #F2F2F2">
+                <em style="font-style: normal"><b><font size="2">Stalinist 'Planning'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font></b></em>
+                </span>
+                <font size="2"><span style="background-color: #F2F2F2">Alec Nove,<i> An Economic History of the USSR</i>, 
+                chs. 7-11 [Internet Archive]</span></font></font></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <strong style="font-weight: bold; color: rgb(45, 59, 69); font-family: 'Lato Extended', Lato, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; background-color: #F0F0EE">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </strong><font face="Verdana" size="2">
+                <strong style="font-weight: bold; color: rgb(45, 59, 69); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; background-color: #F0F0EE">
+                14b) The State, Property and Classes in 'Socialist' Society<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; OPTIONAL:</strong><strong style="color: rgb(45, 59, 69); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; font-weight: 400; background-color: #F0F0EE"><em style="font-style: italic;"><br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</em>Leon Trotsky,<em style="font-style: italic;">&nbsp;The</em><span>&nbsp;</span><em style="font-style: italic;">Revolution 
+                Betrayed&nbsp;</em>[Online at UTM or at<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="https://www.marxists.org/archive/trotsky/1936/revbet/">
+                https://www.marxists.org/archive/trotsky/1936/revbet/</a></strong></font><strong style="font-weight: bold; color: rgb(45, 59, 69); font-family: 'Lato Extended', Lato, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; background-color: #F0F0EE">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong><strong style="font-weight: bold; color: rgb(45, 59, 69); font-family: &quot;Lato Extended&quot;, Lato, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">&nbsp;</strong></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <b><font face="Verdana" size="2" color="#0000FF">
+                <span style="background-color: #F2F2F2">15) </span> </font></b>
+                <font face="Verdana">
+                <b><font size="2"><span style="background-color: #F2F2F2">January 21 - Economic Laws and Gorbachev's 
+                'Perestroika'<br>
+                </span>
+                </font></b>
+                </font><font face="Verdana" size="2">
+                <span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Alec Nove,<i> An Economic History of the USSR</i>, chs. 12-15 
+                [Internet Archive]</span></font></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <font face="Verdana"><b><font size="2">
+                <span style="background-color: #F2F2F2">16) January 28 - </span>
+                </font></b><font size="2">
+                <span style="background-color: #F2F2F2"><b><span style="line-height: 150%">
+                Czechoslovakia and 'Socialism with a Human Face'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></b>
+                </span>
+                <span style="line-height: 150%; background-color: #F2F2F2"><i>Dubcek's Blueprint for 
+                Freedom: his Original Decisions leading to the Invasion of<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Czechoslovakia </i>
+                [Internet Archive]<i><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </i>
+                <b>OPTIONAL:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </b>Galia Golan, The Czechoslovak Reform Movement, pp. 50-93, 
+                150-222, 275<i>-283<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </i>
+                [Internet Archive]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Peter Dolack, 'Workers' Councils in the Prague Spring' in 
+                Socialism and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Democracy<i>,
+                </i>Vol. 3, No. 2, 2018, pp. 32-55 [Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Z.A.B. Zeman, <i>Prague Spring </i>[Internet Archive]<br>
+                <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></font></font>
+                <font size="2">
+                <span style="font-family: Verdana; color: #2C2C2C; background-color:#F2F2F2">
+                <b>
+                16b) January 28 - 
+                Yugoslavia: Workers' Self-Management, the Yugoslav Model<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </b>
+                &nbsp;&nbsp;&nbsp;
+                <a target="_blank" href="16b)%20Yugoslavia%20and%20Workers'%20Self-Management.pdf">
+                16b) Yugoslavia and Workers' Self-Management.pdf</a> <b> <br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </b>
+                </span></font>
+                <span style="font-family: Verdana; color: #2C2C2C; background-color:#F2F2F2">
+                <font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Yoji Kayam<b>a</b>, 'Self-Management in the 
+                Former Yugoslavia<b>' </b>(cut and paste to go to<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Research Gate<br>
+                </font></span><b>
+                <span style="font-family: Verdana; color: #2C2C2C; background-color:#F2F2F2">
+                <font size="2">&nbsp;</font></span></b><span style="font-family: Verdana; color: #2C2C2C; background-color:#F2F2F2"><font size="2"><i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Yugoslavia's Way: The Program of the League of 
+                Communists of Yugoslavia<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i>[Online at UTM]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <br>
+                </font></span>
+                <span style="background:#F2F2F2; line-height: 150%; font-family: Verdana; letter-spacing:-.15pt"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <b>&nbsp;&nbsp; OPTIONAL:</b></font></span><span style="letter-spacing: -0.15pt; background-position: 0% 0%"><font size="2"><span style="font-family: Verdana; background-color:#F2F2F2">&nbsp;</span></font></span><span style="font-family: Verdana; color: #2C2C2C; background-color:#F2F2F2"><font size="2">&nbsp;&nbsp;&nbsp;
+                </font><b><font size="2">&nbsp;&nbsp; </font></b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;  <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Milica Uvalic,<i> The Rise and Fall of Market Socialism in 
+                Yugoslavia<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i>[https://doc-research.org/2018/03/rise-fall-market-socialism-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; yugoslavia/] (cut and paste) </font><b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </font></b></span>
+                <font size="2">
+                <span style="line-height: 150%; font-family: Verdana; color: #2C2C2C; background-color:#F2F2F2">
+                <br>
+&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;Milica Uvalic,<i> Investment and Property Rights in Yugoslavia<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i>[https://www.researchgate.net/publication/259570068](cut and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                paste)</span></font><font face="Verdana" size="2"><span style="background-color: #F2F2F2"><br>
+                </span>
+                </font><span style="background:#F2F2F2; line-height: 150%; font-family: Verdana; letter-spacing:-.1pt"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </font></span>
+                <font size="2">
+                <span style="font-family: Verdana; letter-spacing: -.1pt; background: #F2F2F2 url('https://matthewfabb.com/richardbday/current/pol309y/none')">&nbsp;</span><span lang="EN-GB" style="background:#F2F2F2 url('https://matthewfabb.com/richardbday/current/pol309y/none'); font-family: Verdana; letter-spacing: -.1pt; ">Sharon Zukin<i>,
+                Beyond Marx and Tito: Theory Practice in 
+                Socialist</i></span><i><span style="background-color: #F2F2F2"><font face="Verdana"><br>
+                </font>
+                <span style="font-family: Verdana; letter-spacing: -.1pt; background-image: url('https://matthewfabb.com/richardbday/current/pol309y/none'); background-repeat: repeat; background-attachment: scroll; background-position: 0% 0%">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span>
+                </span>
+                <span style="font-family: Verdana; letter-spacing: -.1pt; background: #F2F2F2 url('https://matthewfabb.com/richardbday/current/pol309y/none')" lang="EN-GB">Yugoslavia</span></i></font><i><span lang="EN-GB" style="font-family: Verdana; letter-spacing: -.1pt; background-color:#F2F2F2"><font size="2">
+                <br>
+                </font>
+                </span></i>
+                <span style="font-family: Verdana; color: #2C2C2C; background-color:#F2F2F2">
+                <font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Darko Suvin,<i> Splendour, Misery and Possibilities,</i> chs. 
+                8-10</font></span></p>
+                <p class="MsoNormal" dir="ltr" align="left"><font size="2">
+                <span style="line-height: 150%; font-family: Verdana; letter-spacing: -0.1pt; background-color:#F2F2F2">
+                <b>17) February 4 - From Mao to Market with 'Chinese 
+                Characteristics'<br>
+                </b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Linda 
+                Yueh, <i>The Economy of China</i>, ch. 2 </span></font><em><font face="Verdana" size="2">
+                <span style="line-height: 150%; color: black; font-style: normal; background: #F2F2F2">[<a target="_blank" href="Economy%20of%20China%202.pdf"><font size="2" color="#0000FF">Economy 
+                of China 2.pdf</font></a>]</span><span lang="EN-GB" style="line-height: 150%; color: black; font-style: normal; background: #F2F2F2"><br>
+                </span><b>
+                <span style="line-height: 150%; color: black; font-style: normal; background: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                OPTIONAL:</span></b></font></em><font size="2"><span style="line-height: 150%; font-family: Verdana; color: #2C2C2C; background-color:#F2F2F2"><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Yasheng Huang, <i>Capitalism with Chinese Characteristics</i> 
+                [Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Peter Nolan,<i> China's Rise, Russia's Fall</i> [Online at UTM]<i><br>
+                </i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Barry Naughton,<i> The Chinese Economy: Transitions and Growth</i> 
+                [Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Barry Naughton &amp; Lellee Tsai (eds),<i> State Capitalism, 
+                Institutional Adaptation and<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                the Chinese Model</i> [Online at UTM]</span></font></p>
+                <p class="MsoNormal" dir="ltr" align="left"><font size="2">
+                <span style="line-height: 150%; font-family: Verdana; color: #2C2C2C; background-color:#F2F2F2">&nbsp;<b>18) 
+                February 11 - </b> </span>
+                </font><font size="2" face="Verdana"><b>
+                <span style="background-color: #F2F2F2">'Shock Therapy' in Transition from Plan to Market (Kornai &amp; 
+                Hayek)<br>
+                </span>
+                </b><span style="background-color: #F2F2F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Janos Kornai, </span> <i>
+                <span style="background-color: #F2F2F2">The Road to a Free Economy
+                </i>[<a target="_blank" href="Kornai1990%20The%20Road.pdf">Kornai1990 
+                The Road.pdf</a>]<i><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i>
+                </span>
+                </font>
+                <font face="Verdana"><font size="2"><span style="background-color: #F2F2F2"> <b>OPTIONAL:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </b></span></font><span style="background-color: #F2F2F2"><strong>
+                <span style="font-size: 10.0pt; font-weight: normal">Isabella M. 
+                Weber,</span></strong><span style="font-size: 10.0pt"><em> How 
+                China Escaped Shock Therapy: The Market Reform<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Debate<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </em></span>
+                </span><strong>
+                <span style="font-size: 10.0pt; font-weight: normal">
+                <a target="_blank" href="Preview%20of%20Isabella%20M.%20Weber,%20How%20China%20Escaped%20Shock%20Therapy.pdf">
+                <font size="2" color="#0000FF">
+                <span style="background-color: #F2F2F2">Preview of Isabella M. Weber, How 
+                China Escaped Shock Therapy.pdf</span></font></a></span></strong></font></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <font face="Verdana" size="2">
+                <span style="background-color: #F2F2F2">&nbsp; </span>
+                </font>
+                <b><font face="Verdana" size="2" color="#FF0000">
+                <span style="background-color: #F2F2F2">READING WEEK 
+                FEBRUARY 18-21</span></font></b></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <font size="2" face="Verdana">
+                <span style="background-color: #F2F2F2">________________________________________________________________________________&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </span>
+                </font></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <font size="2" face="Verdana"><b>
+                <span style="background-color: #F2F2F2">SECTION IV:
+                MARKETS, EFFICIENCY AND JUSTICE<br>
+                ______________________________________________________________________
+                </span>
+                </b></font></p>
+                <p class="MsoNormal" dir="ltr"><font size="2" face="Verdana"><b>
+                <span style="background-color: #F2F2F2">19) February 25 - Yeltsin's Russia: 
+                Economic 'Shock Therapy' and 'Cultural Shock'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </span>
+                </b><span style="background-color: #F2F2F2">Martin MCauley, <i>Bandits, Gangsters and the Mafia</i>, 
+                chs. 8-10 [Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <b>OPTIONAL:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </b>Joseph E. Stiglitz, <i>Globalization and its Discontents</i>, 
+                ch. 5 [<a target="_blank" href="Who%20Lost%20Russia.pdf"><font color="#0000FF" size="2">Who 
+                lost Russia.pdf</font></a><u><span style="background-position: 0% 0%">]</span></u><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Marshall I. Goldman, <i>The Piratization of Russia </i>[Online 
+                at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Neil Robinson (ed), <i>The Political Economy of Russia, </i>chs. 
+                3,4,6 [Online at UTM]</span></font></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <font color="#FF0000"><b>20) March 4 - SECOND TERM TEST 35%</b></font></p>
+                <p class="MsoNormal" dir="ltr" align="left"><font size="2">
+                <font face="Verdana"><b>
+                <span style="background-color: #F2F2F2">21) March 11 - John Rawls: Markets and a Theory of Justice<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </span>
+                </b><span style="background-color: #F2F2F2">Stanford Encyclopedia of Philosophy (Original Position)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;<u><span style="background-position: 0% 0%; line-height: 150%; background-image:url('https://matthewfabb.com/richardbday/current/pol309y/none'); background-repeat:repeat; background-attachment:scroll">[</span></u></span></font><span style="background-color: #F2F2F2"><a href="http://plato.stanford.edu/entries/original-position/" style="color: blue; text-decoration: underline; text-underline: single"><span lang="EN-GB" style="background-position: 0% 0%; line-height: 150%; text-decoration: none; background-image:url('https://matthewfabb.com/richardbday/current/pol309y/none'); background-repeat:repeat; background-attachment:scroll"><font face="Verdana" size="2">http://plato.stanford.edu/entries/original-position/</font></span></a></span><font face="Verdana"><u><span style="line-height: 150%; background: #F2F2F2">]</span></u></font></font></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <span style="background-color: #F2F2F2; background-position: 0% 0%">
+                <font size="2"><font face="Verdana"><b>22) March 18 - Guaranteed Income: a 
+                Practical Common Good for the Future of the<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welfare 
+                State?<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </b>
+                David A. Green, J.R. Kesselman, D. Perrin, G. Petit, L.M. Tedds, 
+                F/ St.-Hilaire,<b><br>
+                </b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <i>Basic Income &amp; A Just Society - Policy Choices for Canada's 
+                Social Safety <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Net, </i>Part V, pp. 427-469<i> </i></font><b>
+                <font face="Verdana"><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</font></b></font></span><em><span lang="EN-GB" style="background-position: 0% 0%; font-size: 12.0pt; line-height: 150%; color: black; font-style: normal; background-image:url('https://matthewfabb.com/richardbday/current/pol309y/none'); background-repeat:repeat; background-attachment:scroll"><font size="2"><a href="Guaranteed%20Income.pdf" target="_blank" style="color: blue; text-decoration: underline; text-underline: single; background-color:#F2F2F2"><font face="Verdana" size="2">Guaranteed 
+                Income.pdf</font></a></font></span></em></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <font size="2" face="Verdana"><b>
+                <span style="background-color: #F2F2F2">23) March 25 - </span>
+                </b></font><font face="Verdana">
+                <font size="2"><b><span style="background-color: #F2F2F2">Globalization, Efficiency and 
+                Justice <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </span>
+                </b><span style="background-color: #F2F2F2">Paul Hirst &amp; Grahame Thompson, <i>Globalization in Question: 
+                The International Economy<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                and the Possibilities of Governance </i>[</span></font><span style="line-height: 150%"><font size="2"><span style="background-color: #F2F2F2">https://www.pdfdrive.com]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <b>OPTIONAL:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </b>R. B. Day &amp; Joseph Masciulli (eds), <i>Globalization and 
+                Political Ethics</i>, ch. 1<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </span>
+                </font></span></font><em><font size="2">
+                <span lang="EN-GB" style="background-position: 0% 0%; font-size: 12.0pt; line-height: 150%; color: black; font-style: normal; background-image:url('https://matthewfabb.com/richardbday/current/pol309y/none'); background-repeat:repeat; background-attachment:scroll">
+                <font face="Verdana" size="2">
+                <a href="Globalization%20and%20Political%20Ethics.pdf" target="_blank" style="color: blue; text-decoration: underline; text-underline: single; background-color:#F2F2F2">
+                <font size="2">Globalization and Political Ethics.pdf</font></a></font></span></font></em><font size="2" face="Verdana"><span style="background-color: #F2F2F2"><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Kenichi Ohmae, <i>The End of the Nation State </i>
+                <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Harold James, <i>The End of Globalization: Lessons from the 
+                Great Depression<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </i>[Online at UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Dani Rodrik, <i>Has Globalization Gone Too Far </i>[Online at 
+                UTM]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                Dani Rodrik, </span> <i><span style="background-color: #F2F2F2">The Globalization Paradox
+                </span> </i></font></p>
+                <p class="MsoNormal" dir="ltr" align="left">
+                <font size="2" face="Verdana"><b>
+                <span style="background-color: #F2F2F2">April 1 - </span> 
+                </b></font>
+                <span style="background-color: #F2F2F2; background-position: 0% 0%">
+                <b><font face="Verdana" size="2">Science and Ethics in Political 
+                Economy </font></b></span><font face="Verdana" size="2">
+                <span style="background-position: 0% 0%">
+                <b><span style="background-color: #F2F2F2">&nbsp;</span></b></span><span style="background-color: #F2F2F2"><b>[<font color="#FF0000">ESSAYS DUE 30%</font>]</b></span><span style="background-color: #D3D3D3; background-position: 0% 0%"><b><br>
+&nbsp;</b></span></font></p>
+                </td>
+              </tr>
+              <tr>
+                <td valign="bottom" align="center" height="20">
+                <img src="images/blueline.gif" height="1" width="540" vspace="5"><br>
+                Last Modified On:&nbsp;
+                <script>document.write(document.lastModified)</script>&nbsp;</td>
+              </tr>
+              <tr>
+                <td valign="bottom" align="center" height="20">
+                &nbsp;</td>
+              </tr>
+            </tbody></table>
+            </td>
+          </tr>
+        </tbody></table>
+        </td>
+      </tr>
+      <tr>
+        <td bgcolor="#03266C" height="20" colspan="2" align="right">
+        <a href="mailto:rbday@utm.utoronto.ca">
+        <img src="images/contact.gif" border="0" width="140" height="20"></a></td>
+      </tr>
+    </tbody></table>
+    </td>
+  </tr>
+</tbody></table>
+
+
+<!-- Mirrored from www.erin.utoronto.ca/~w3rbday/pol309y/readings.html by HTTrack Website Copier/3.x [XR&CO'2010], Tue, 06 Sep 2011 00:54:19 GMT -->
+
+</body></html>

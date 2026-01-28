@@ -1,0 +1,70 @@
+@font-face {
+  font-family: NuosuSIL-Regular;
+  src: url(../fonts/NuosuSIL-Regular.ttf);
+  
+}
+
+.footer {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #FFFFFF}
+
+.feature {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #666666}
+.feature  A:link  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #993333}
+.feature  A:visited  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #993333}
+.feature  A:hover  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #CC3333}
+
+.articletext {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; color: #000000}
+.articletext  A:link  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; color: #993333}
+.articletext  A:visited  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; color: #993333}
+.articletext  A:hover  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; color: #CC3333}
+
+.purpletext {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #660000}
+.purpletext A:link  {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #660000}
+.purpletext A:visited  {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #660000}
+.purpletext A:hover  {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #660000}
+
+.bodytext {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #FFFFFF}
+.bodytext  A:link  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #993333}
+.bodytext  A:visited  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #993333}
+.bodytext  A:hover  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #CC3333}
+
+.bodynav {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #FFFFFF}
+.bodynav  A:link  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #993333}
+.bodynav  A:visited  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #993333}
+.bodynav  A:hover  { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #CC3333}
+
+.bodynavcurrent {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #FFFFFF}
+
+.subtitle {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 16px; color: #FFFFFF; }
+.subtitlesmall {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 14px; color: #FFFFFF; }
+.body_text {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; font-style: normal; line-height: normal; font-weight: normal; color: #000000}
+body {  font-family: Georgia, "Times New Roman", Times, serif; font-size: 10pt; font-style: normal; line-height: normal; font-weight: normal}
+
+
+.header-text {
+	font-family: NuosuSIL-Regular;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+.header-text span {
+    width: 504px;
+    display: inline-block;
+    text-align: left;
+    height: 60px;
+    line-height: 60px;
+    text-indent: 28px;
+    background-image: url(images/course_title_blank.gif);
+}
+td, span {
+	vertical-align:top;
+}
+.header-text img {
+	display: inline-block;
+}
+.header-size span {
+    width: 790px;
+    height: 99px;
+	line-height: 99px;
+	text-align: center;
+	background-image: url(images/banner_top_border_home-blank.gif);
+
+}
